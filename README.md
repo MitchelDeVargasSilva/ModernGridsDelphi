@@ -1,1 +1,1 @@
-# ModernGridsDelphi
+# Modern Grids Delphi
